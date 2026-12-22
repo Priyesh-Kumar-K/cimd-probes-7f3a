@@ -1,0 +1,16 @@
+{
+ "client_id": "https://raw.githubusercontent.com/Priyesh-Kumar-K/cimd-probes-7f3a/main/probe-canva.json",
+ "client_name": "cimd-logo-probe-canva",
+ "client_uri": "https://example.com/",
+ "redirect_uris": [
+  "http://localhost:8080/cb"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "logo_uri": "https://webhook.site/daadc9ad-2701-4521-875f-0fb115b501ba?c=cimdlogo-canva"
+}
